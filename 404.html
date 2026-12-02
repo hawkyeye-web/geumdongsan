@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>페이지를 찾을 수 없습니다 | 금동산공인중개사사무소</title>
+    <meta name="robots" content="noindex,follow">
+    <meta name="theme-color" content="#0e2338">
+    <link rel="icon" href="assets/favicon.png" sizes="64x64" type="image/png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@700;900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .error-page {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 48px 24px;
+            background:
+                radial-gradient(900px 420px at 80% 0%, rgba(200, 162, 74, 0.16), transparent 60%),
+                linear-gradient(160deg, var(--navy) 0%, #0c2137 55%, var(--navy-deep) 100%);
+            color: var(--cream);
+            text-align: center;
+        }
+
+        .error-inner {
+            max-width: 520px;
+        }
+
+        .error-inner img {
+            width: 128px;
+            margin: 0 auto 28px;
+        }
+
+        .error-code {
+            font-family: var(--serif);
+            font-size: 13px;
+            letter-spacing: 0.24em;
+            color: var(--gold-light);
+            margin-bottom: 14px;
+        }
+
+        .error-inner h1 {
+            font-family: var(--serif);
+            font-size: clamp(24px, 5vw, 34px);
+            line-height: 1.45;
+            color: #fffef9;
+            margin-bottom: 16px;
+        }
+
+        .error-inner p {
+            font-size: 15.5px;
+            line-height: 1.8;
+            color: rgba(247, 244, 236, 0.78);
+            margin-bottom: 28px;
+        }
+
+        .error-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            justify-content: center;
+        }
+    </style>
+</head>
+
+<body>
+    <main class="error-page">
+        <div class="error-inner">
+            <img src="assets/logo-mark.png" alt="금동산공인중개사사무소" width="220" height="96" decoding="async">
+            <p class="error-code">404 · NOT FOUND</p>
+            <h1>찾으시는 페이지가 없습니다</h1>
+            <p>
+                주소가 바뀌었거나 페이지가 정리되었을 수 있습니다.
+                아래에서 처음으로 돌아가시거나, 전화로 문의해 주세요.
+            </p>
+            <div class="error-actions">
+                <a class="btn btn-gold" href="/">홈으로</a>
+                <a class="btn btn-ghost" href="tel:0432634668">043-263-4668</a>
+            </div>
+        </div>
+    </main>
+</body>
+
+</html>
